@@ -222,7 +222,7 @@ As of version 2015.02.14, selectors support the following syntax:
 | Selector | Description | Comments |
 | --------- | -------------- | -------- |
 | * | [[https://raw.githubusercontent.com/bitbasher/relativity.scad/master/images/selectors/all.png]] | selects all primitives | 
-| A,B | [[https://raw.githubusercontent.com/bitbasher/relativity.scad/master/images/selectors/A-or-B.png]] | Selects all primitives of class "A" or "B" | note the lack of whitespace
+| A,B | [[https://raw.githubusercontent.com/bitbasher/relativity.scad/master/images/selectors/A-or-B.png]] | Selects all primitives of class "A" or "B". Note the lack of whitespace
 | not(A) | [[https://raw.githubusercontent.com/bitbasher/relativity.scad/master/images/selectors/not-A.png]] | Selects all primitives where $class does *not* contain "A" | 
 | child.A | [[https://raw.githubusercontent.com/bitbasher/relativity.scad/master/images/selectors/child-A.png]] | Selects all primitives both of class "child" and "A". NOTE: this differs from CSS, where "." indicates a selection based on class
 | parent grandchild | [[https://raw.githubusercontent.com/bitbasher/relativity.scad/master/images/selectors/parent-grandchild.png]] | Selects all primitives of class "grandchild" with any ancestor of class "parent" | 
