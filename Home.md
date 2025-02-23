@@ -268,6 +268,7 @@ The library includes the following functions:
 
 
 ## Demos
+the full discriptions of the demo projects now have a [separate wiki page](https://github.com/bitbasher/relativity.scad/wiki/Demos)
 Link | Render |  Description
 --- | --- | ---
 [[Tree]] |  A fractal tree rendered using `parent()` and `mirrored()`
