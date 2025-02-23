@@ -7,7 +7,8 @@
 [Alignment](#alignment)  
 [Orientation](#orientation)  
 [Sizing](#sizing)  
-[Styling](#styling-aka-csg)  
+[Styling](#styling-aka-csg)
+[String Theory](#stringTheory)
 [Demos](#demos)
 
 ### Installation
