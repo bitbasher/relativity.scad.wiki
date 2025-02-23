@@ -234,7 +234,10 @@ As of version 2015.02.14, selectors support the following syntax:
 Note that syntax shown above may be subject to change. This is particularly the case where incongruities exist with the CSS selector syntax.
 
 ## StringTheory
-This library is a spin off of [Relativity](https://www.thingiverse.com/thing:349943), my other OpenSCAD library. I needed a string processing library for some more advanced features I wanted to implement, and since none were available to my liking I rolled my own.
+This library is a part of Carl Davidson's [Relativity](https://www.thingiverse.com/thing:349943) library for OpenSCAD.
+He needed a string processing library so he built his own.
+It can be downloaded from [String Theory on Thingverse](https://www.thingiverse.com/thing:526023) or from here on Github.
+
 The library includes the following functions:  
 
     before(string, end)
