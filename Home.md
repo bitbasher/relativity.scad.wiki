@@ -232,7 +232,8 @@ As of version 2015.02.14, selectors support the following syntax:
 | (parent child),B grandchild | [[https://raw.githubusercontent.com/bitbasher/relativity.scad/master/images/selectors/parens-child-B-grandchild.png]] | Selects two types of primitives. The first type is of class "grandchild" with ancestor of class "A". The second type is of class "grandchild" with ancestor of class "B". NOTE: Normal operator precedence is overridden by parentheses, unlike CSS.
 
 Note that syntax shown above may be subject to change. This is particularly the case where incongruities exist with the CSS selector syntax.
-## String Theory
+
+## StringTheory
 This library is a spin off of [Relativity](https://www.thingiverse.com/thing:349943), my other OpenSCAD library. I needed a string processing library for some more advanced features I wanted to implement, and since none were available to my liking I rolled my own.
 The library includes the following functions:  
 
