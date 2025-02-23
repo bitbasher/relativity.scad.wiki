@@ -233,10 +233,10 @@ As of version 2015.02.14, selectors support the following syntax:
 
 Note that syntax shown above may be subject to change. This is particularly the case where incongruities exist with the CSS selector syntax.
 
-## String Theory
+## String Theory [wiki documentation](https://github.com/bitbasher/relativity.scad/wiki/String-Theory)
 This library is a part of Carl Davidson's [Relativity](https://www.thingiverse.com/thing:349943) library for OpenSCAD.
 He needed a string processing library so he built his own.
-It can be downloaded from [String Theory on Thingverse](https://www.thingiverse.com/thing:526023) or from here on Github.
+It can be downloaded from [String Theory on Thingverse](https://www.thingiverse.com/thing:526023) or from here on GitHub.
 
 The library includes the following functions:  
 
