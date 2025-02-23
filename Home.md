@@ -7,9 +7,9 @@
 [Alignment](#alignment)  
 [Orientation](#orientation)  
 [Sizing](#sizing)  
-[Styling](#styling-aka-csg)
-[String Theory](#stringTheory)
-[Demos](#demos)
+[Styling](#styling-aka-csg)  
+[String Theory](#stringTheory)  
+[Demos](#demos)  
 
 ### Installation
 To use the library on your own machine, download "relativity.scad" from the project page on Thingiverse. This will get you the latest stable release. Alternatively, you can download the latest unstable release of relativity.scad from the root folder of the project page on github.
