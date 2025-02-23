@@ -1,0 +1,25 @@
+11/5/2022 The development phase of relativity.scad has completed successfully for sometime now. To make it official: this project will remain in maintenance mode for the foreseeable future. I am still gladly accepting pull requests for fixes and features, however users may have to expect long response times, on par with response times from previous PRs shown in github. If anyone would like to help out in reducing response times by helping to maintain the project, please let me know [here](https://github.com/davidson16807/relativity.scad/issues/22) and I can make arrangements. In the meantime, I have taken several suggestions and pull requests from the past few years and have made a new release. Big thanks goes to [aleung](https://github.com/davidson16807/relativity.scad/pulls?q=is%3Apr+author%3Aaleung) over on github for the PR he made that addressed the many warning messages users get when running on modern versions of OpenSCAD.
+
+1/25/16 Took down the link to the 2014.03 compatible version, since it was causing confusion. 
+
+11/26/15 Added new CSS-like operations: colored(), resized(), and scaled(). Also, fixed an issue causing selectors to not correctly interpret parent-child relationships.
+
+3/17/15: relativity.scad has been updated to make use of new functionality in the 2015.03 version of OpenSCAD. relativity.scad is no longer compatible with OpenSCAD version 2014.03. If you wish to continue using 2014.03, the older version of relativity.scad is still available under the Downloads section as "[relativity.2014.03.scad](https://www.thingiverse.com/download:1168738)"   
+
+2/14/15: Implemented support for parent/child and ancestor/descendant relationships in the selector engine. Selectors now enforce whitespace sensitivity. A useful new module has been added, [attach()](https://github.com/davidson16807/relativity.scad/wiki/CSG-operations#attach). This module allows you to invoke the children() operator multiple times throughout a module, then specify which instance of children() you want to attach to. There is [a new demo](https://github.com/davidson16807/relativity.scad/wiki/Motor-Mount)  on the wiki that demonstrates this functionality  
+
+1/19/15: CSG operations can now be assigned a value for $class. This enables them to be used by other CSG operations higher up the call stack. differed() now accepts positive as an optional parameter that defaults to the opposite of negative. Two selector based operations have been introduced, show() and hide(), with obvious functionality.  
+
+12/25/14: Relativity now borrows code from the [String Theory](https://www.thingiverse.com/thing:526023) library. This enables advanced class selectors in CSG operations such as negation and class union, e.g. hulled("not(foo)") or hide("this,that"). Syntax for these operations are intended to match documentation for [existing standards](http://www.w3schools.com/jquery/jquery_ref_selectors.asp) used in web development. Details are available on the [wiki](https://github.com/davidson16807/relativity.scad/wiki/CSG-operations#selectors)   
+
+10/31/14: construct has been renamed to differed, which now works through a $class parameter much like the class attribute of html. Other modules similar to construct have been added, including hulled and intersected. Two new parameters were added, $inward and $outward, which represent vectors towards and away from the center of the parent object. The anchor parameter now defaults to $inward. Miscellaneous functions such as mill and slice are now depreciated. Check the [wiki](https://github.com/davidson16807/relativity.scad/wiki/CSG-operations) for more details.   
+
+9/7/14: Attempts to align objects to parents of indeterminate size will result in no translation having occurred. This is to address situations where objects would accidentally become lost from sight.  Moved morphological functions to a secondary file, morphology.scad. Added a very useful new function, [construct](https://github.com/davidson16807/relativity.scad/wiki/construct)  
+
+8/23/14: Diameter and height parameters for rod default to indeterminate  
+
+8/20/14: The visible parameter within geometric primitives has been replaced by a special variable, $show. The use of a special variable makes it much easier to use existing complex geometries as place holders when positioning other objects. $show is chosen over $visible as I find the variable is used frequently enough to require shortening the length of its name.  
+
+8/18/14: Addressed some issues resulting from the interaction of box, rod, and orientation. Parameters for mill() have been modified to better express through holes and to allow specification for the direction of cut.  
+
+7/24/14: added orientation parameter to geometric primitives, simplifying situations where you need to rotate cylinders without disturbing the rotation of their children.
