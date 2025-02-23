@@ -11,7 +11,7 @@
 [String Theory](#stringTheory)  
 [Demos](#demos)  
 
-### Installation
+## Installation
 To use the library on your own machine, download "relativity.scad" from the project page on Thingiverse. This will get you the latest stable release. Alternatively, you can download the latest unstable release of relativity.scad from the root folder of the project page on github.
 
 Once you download the file, place it in the OpenSCAD folder on your machine. The location of this folder varies by operating system. Start OpenSCAD and type the following:
@@ -21,7 +21,7 @@ Once you download the file, place it in the OpenSCAD folder on your machine. The
 Its important you import relativity using the "include" keyword. relativity.scad needs to declare variables during its initialization. If you import relativity.scad with the "use" keyword, OpenSCAD will not load these variables, and strange behavior will result!
 
 
-### Primitives 
+## Primitives 
 
 This OpenSCAD library adds functionality to size, position, and orient objects relative to other geometric primitives.   
 
@@ -35,7 +35,7 @@ Render | Module | Replaces
 
 All the original geometry primitives are still there if you need them, and you can decide how much or how little to use them. The new primitives have most all the behavior of their old counterparts, but with two important distinctions. 
 
-### Centering
+## Centering
 
 First, in place of `center` is a new attribute, `anchor`. This attribute specifies where the axis of rotation is to be placed relative to the object. The `anchor` attribute is given as a vector whose elements range from -1 (e.g. bottom of axis) to 1 (e.g. top of axis). A value of 0 indicates the anchor is to be centered along an axis. 
 
@@ -46,7 +46,7 @@ Y| ![anchor = \[0,1,0\]](https://raw.githubusercontent.com/davidson16807/relativ
 Z| ![anchor = \[0,0,1\]](https://raw.githubusercontent.com/davidson16807/relativity.scad/master/images/anchor001.png) anchor = [0,0,1] | ![anchor = \[0,0,0\]](https://raw.githubusercontent.com/davidson16807/relativity.scad/master/images/anchor000.png) anchor = [0,0,0]| ![anchor = \[0,0,-1\]](https://raw.githubusercontent.com/davidson16807/relativity.scad/master/images/anchor00-1.png) anchor = [0,0,-1] 
  
 
-### Alignment
+## Alignment
 The second distinction among these new primitives allows for the creation of child objects. By default, a child object is positioned with its origin at the center of its parent:  
 
 	box(50, anchor=[0,0,-1])
@@ -108,7 +108,7 @@ The `anchor` parameter defaults to `$inward`. This is meant to facilitate stacki
 	rod(50);
 
 
-### Orientation
+## Orientation
 Child objects by default will maintain the same z-axis orientation as their parent objects
 
 	box(50, anchor=[0,0,-1])
@@ -134,7 +134,7 @@ You can also pass a list of vectors to `orient`. In this case, `orient` will cre
     orient([x,y,z])  
     rod(d=25, h=50, $class="hole");  
 
-### Sizing
+## Sizing
 
 relativity.scad exposes a dynamic variable, `$parent_size`, in case there are any unforeseen circumstances where something needs to be done relative to a parent object. This can also be used when setting the size of a child, say, when creating a fractal: 
 
@@ -173,7 +173,7 @@ Another, more unfortunate side effect means `rod` does not currently support mul
     hulled() rod(d=30, h=infinitesimal) rod(d=10, h=20);
 
 
-### Styling (AKA "CSG")
+## Styling (AKA "CSG")
 
 Relativity.scad transforms the way you work with objects in OpenSCAD. You'll find yourself working a lot more with "tree-like" structures, where geometric primitives nest inside one another. This is similar to the way you write using nested tags in html. Just like html, there is a system for performing operations on the tree-like structure. In html, there's css. In relativity, there's the [[CSG operations|CSG-operations]]:
 
@@ -234,7 +234,7 @@ As of version 2015.02.14, selectors support the following syntax:
 Note that syntax shown above may be subject to change. This is particularly the case where incongruities exist with the CSS selector syntax.
 
  
-### Demos
+## Demos
 Link | Render |  Description
 --- | --- | ---
 [[Tree]] | [[https://raw.githubusercontent.com/bitbasher/relativity.scad/master/demos/tree/7.png \| width=200px]] | A fractal tree rendered using `parent()` and `mirrored()`
