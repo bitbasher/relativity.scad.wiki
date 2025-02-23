@@ -8,7 +8,7 @@
 [Orientation](#orientation)  
 [Sizing](#sizing)  
 [Styling](#styling-aka-csg)  
-[String Theory](#String Theory)   ( [wiki page](https://github.com/bitbasher/relativity.scad/wiki/String-Theory) )  
+[String Theory](#String-Theory)   ( [wiki page](https://github.com/bitbasher/relativity.scad/wiki/String-Theory) )  
 [Demos list](#demos) ( [wiki page](https://github.com/bitbasher/relativity.scad/wiki/Demos) )  
 
 ## Installation
