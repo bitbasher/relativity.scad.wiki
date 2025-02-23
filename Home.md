@@ -232,8 +232,37 @@ As of version 2015.02.14, selectors support the following syntax:
 | (parent child),B grandchild | [[https://raw.githubusercontent.com/bitbasher/relativity.scad/master/images/selectors/parens-child-B-grandchild.png]] | Selects two types of primitives. The first type is of class "grandchild" with ancestor of class "A". The second type is of class "grandchild" with ancestor of class "B". NOTE: Normal operator precedence is overridden by parentheses, unlike CSS.
 
 Note that syntax shown above may be subject to change. This is particularly the case where incongruities exist with the CSS selector syntax.
+## String Theory
+This library is a spin off of [Relativity](https://www.thingiverse.com/thing:349943), my other OpenSCAD library. I needed a string processing library for some more advanced features I wanted to implement, and since none were available to my liking I rolled my own.
+The library includes the following functions:  
 
- 
+    before(string, end)
+    after(string, start)
+    between(string, start, end)
+    substring(string, start, length)
+    upper(string)
+    lower(string)
+    title(string)
+    is_empty(string)
+    is_null_or_empty(string)
+    is_null_or_whitespace(string)
+    equals(this, that, ignore_case=false)
+    starts_with(string, start, ignore_case=false)
+    ends_with(string, end, ignore_case=false)
+    reverse(string)
+    trim(string)
+    parse_int(string, base)
+    parse_float(string)
+    tokenize(string, index)
+    join(strings, delimiter)
+    split(string, seperator=" ", ignore_case = false)
+    index_of(string, goal, ignore_case=false, regex=false)
+    contains(string, substring, ignore_case=false, regex=false)
+    replace(string, replaced, replacement, ignore_case=false, regex=false)
+    grep(string, pattern)
+    peg(string, grammar) 
+
+
 ## Demos
 Link | Render |  Description
 --- | --- | ---
