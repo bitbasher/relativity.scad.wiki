@@ -8,7 +8,7 @@
 [Orientation](#orientation)  
 [Sizing](#sizing)  
 [Styling](#styling-aka-csg)  
-[String Theory](#stringTheory)   ( [wiki page](https://github.com/bitbasher/relativity.scad/wiki/StringTheory) )  
+[String Theory](#String-Theory)   ( [wiki page](https://github.com/bitbasher/relativity.scad/wiki/StringTheory) )  
 [Demos list](#demos) ( [wiki page](https://github.com/bitbasher/relativity.scad/wiki/Demos) )  
 
 ## Installation
@@ -233,7 +233,7 @@ As of version 2015.02.14, selectors support the following syntax:
 
 Note that syntax shown above may be subject to change. This is particularly the case where incongruities exist with the CSS selector syntax.
 
-## StringTheory
+## String Theory
 This library is a part of Carl Davidson's [Relativity](https://www.thingiverse.com/thing:349943) library for OpenSCAD.
 He needed a string processing library so he built his own.
 It can be downloaded from [String Theory on Thingverse](https://www.thingiverse.com/thing:526023) or from here on Github.
