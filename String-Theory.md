@@ -1,15 +1,27 @@
-This library is a spin off of [Relativity](https://www.thingiverse.com/thing:349943), my other OpenSCAD library.
-I needed a string processing library for some more advanced features I wanted to implement, and since none were available to my liking I rolled my own.
+This library is a spin off of [Relativity](https://www.thingiverse.com/thing:349943), Carl Davidson's OpenSCAD "relativity" library.
+
+Note that strings are indexed from zero to len(string), so for string "abc", the length is 3 but string[0]='a', and the last character of the string is string[len(string)-1] = 'c'.
+
 The library includes the following functions:  
 
     before(string, end)
+       // result = before("this is text", 3); // result is "this", not "thi"
     after(string, start)
+       // result = after("this is text", 8); // result is "text", not " text"
     between(string, start, end)
+       // make a new string from string[start] up to the character before start[end].
+       //result = between("this is text", 6, 7); // result is "is", not "" and not "is "
     substring(string, start, length)
+       // take "length" characters beginning at string[start] and return them as a new string.
     upper(string)
+       // result = upper( "This IS a tEST." ); // THIS IS A TEST.
     lower(string)
+       // result = lower( "This IS a tEST." ); // this is a test.
     title(string)
+       // capitalize all words ignoring case of characters in each word after the first
+       // result = title( "This IS a tEST." ); // This IS A TESt.
     is_empty(string)
+       // returns true if string is ""
     is_null_or_empty(string)
     is_null_or_whitespace(string)
     equals(this, that, ignore_case=false)
